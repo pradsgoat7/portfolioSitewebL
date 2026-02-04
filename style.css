@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: aliceblue;
+}
+
+.banner {
+    background-color: #d6e2e9; /* Pastel Blue */
+    padding: 30px 0;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.mainInformation {
+    text-align: center;
+    margin: 20px 0;
+    font-style: italic;
+    color: #555;
+}
+
+.imgDescription {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 0;
+    flex-wrap: wrap; /* Makes it mobile friendly */
+}
+
+.image1 {
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* Circular professional look */
+    border: 8px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.description {
+    flex: 1;
+    min-width: 300px;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns for professionalism */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.hobbies {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 40px 0;
+}
+
+.personalInfo {
+    margin-top: 50px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    background-color: #6d8299;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #55667a;
+    transform: translateY(-2px);
+}
